@@ -1,1 +1,571 @@
-
+[
+  {
+    "id": "propofol",
+    "name": "Propofol",
+    "brand": "Diprivan",
+    "classShort": "Hipnótico",
+    "classFull": "Hipnótico IV (alquilfenol)",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (glucuronidación) y aclaramiento extrahepático; excreción renal de metabolitos",
+    "storage": "15–25 °C; no congelar. Técnica aséptica estricta (desechar a las 6–12 h según fabricante)",
+    "presentations": [
+      { "label": "Emulsión 1% (10 mg/mL)", "mgPerMl": 10 },
+      { "label": "Emulsión 2% (20 mg/mL)", "mgPerMl": 20 }
+    ],
+    "infusions": [
+      { "label": "Sin diluir 1% (10 mg/mL)", "mgPerMl": 10 },
+      { "label": "Sin diluir 2% (20 mg/mL)", "mgPerMl": 20 }
+    ],
+    "uses": [
+      "Inducción y mantenimiento de anestesia general (incluida TIVA)",
+      "Sedación consciente o profunda para procedimientos",
+      "Sedación en ventilación mecánica (UCI)",
+      "Propiedades antieméticas a dosis subhipnóticas"
+    ],
+    "dosing": [
+      { "label": "Inducción IV (adulto sano)", "type": "bolus_mg_kg", "min": 1.5, "max": 2.5, "formulaText": "1.5–2.5 mg/kg IV titulado (reducir a 1–1.5 mg/kg en ancianos o inestables)" },
+      { "label": "Inducción IV (pediátrico > 3 años)", "type": "bolus_mg_kg", "min": 2.5, "max": 3.5, "formulaText": "2.5–3.5 mg/kg IV titulado" },
+      { "label": "Mantenimiento anestesia (infusión)", "type": "inf_mcg_kg_min", "min": 100, "max": 200, "formulaText": "100–200 mcg/kg/min (equiv. 6–12 mg/kg/h; titular a profundidad)" },
+      { "label": "Sedación (infusión)", "type": "inf_mcg_kg_min", "min": 25, "max": 75, "formulaText": "25–75 mcg/kg/min (equiv. 1.5–4.5 mg/kg/h)" }
+    ],
+    "pk": { "onset": "15–45 s", "peak": "1–2 min", "duration": "5–10 min (bolo único)" },
+    "pharmacology": "Potencia el receptor GABA-A produciendo hipnosis rápida y recuperación clara. Carece de efecto analgésico. Disminuye el flujo sanguíneo cerebral, CMRO₂ y PIC, pero reduce también las resistencias vasculares sistémicas y la contractilidad miocárdica.",
+    "alerts": [
+      "Hipotensión marcada y apnea frecuente tras bolo rápido; titular lentamente en ancianos, hipovolémicos y ASA III–IV.",
+      "Dolor en la inyección: usar vena de buen calibre y/o lidocaína previa.",
+      "Síndrome de infusión por propofol (PRIS) en infusiones prolongadas/dosis altas (> 4 mg/kg/h por > 48 h): acidosis metabólica, rabdomiólisis, hiperpotasemia e insuficiencia cardíaca.",
+      "Revisar ficha técnica local ante antecedentes de alergia grave a soja, huevo o componentes de la emulsión."
+    ]
+  },
+  {
+    "id": "etomidate",
+    "name": "Etomidato",
+    "classShort": "Hipnótico",
+    "classFull": "Hipnótico IV derivado de imidazol",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hidrólisis por esterasas hepáticas y plasmáticas; excreción renal",
+    "storage": "15–25 °C (verificar formulación en propilenglicol vs. emulsión lipídica)",
+    "presentations": [
+      { "label": "Ampolla 2 mg/mL", "mgPerMl": 2 }
+    ],
+    "infusions": [],
+    "uses": [
+      "Inducción anestésica en pacientes hemodinámicamente inestables o con cardiopatía grave",
+      "Intubación de secuencia rápida con baja reserva cardiovascular"
+    ],
+    "dosing": [
+      { "label": "Inducción IV (adulto y > 10 años)", "type": "bolus_mg_kg", "min": 0.2, "max": 0.3, "formulaText": "0.2–0.3 mg/kg IV (en shock/ancianos valorar 0.1–0.2 mg/kg)" }
+    ],
+    "pk": { "onset": "30–60 s", "peak": "1 min", "duration": "3–8 min" },
+    "pharmacology": "Agonista GABAérgico de rápido inicio sin efecto analgésico. Preserva notablemente la frecuencia cardíaca, presión arterial y gasto cardíaco, manteniendo la presión de perfusión cerebral mientras reduce FSC y PIC.",
+    "alerts": [
+      "No recomendado para infusión continua por inhibición de la 11-beta-hidroxilasa (supresión adrenocortical transitoria desde una sola dosis; valorar riesgo en sepsis).",
+      "Mioclonías frecuentes (atenuables con premedicación con opioide o benzodiazepina).",
+      "Alta incidencia de náuseas y vómitos postoperatorios; la formulación en propilenglicol causa dolor y tromboflebitis."
+    ]
+  },
+  {
+    "id": "ketamine",
+    "name": "Ketamina (HCl)",
+    "classShort": "Hipnótico",
+    "classFull": "Anestésico disociativo (antagonista NMDA)",
+    "source": "Ficha FDA / Guías de analgesia multimodal",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (CYP3A4/CYP2B6 a norketamina activa); excreción renal",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "50 mg/mL", "mgPerMl": 50 },
+      { "label": "10 mg/mL", "mgPerMl": 10 },
+      { "label": "100 mg/mL", "mgPerMl": 100 }
+    ],
+    "infusions": [
+      { "label": "250 mg / 250 mL (1 mg/mL)", "mgPerMl": 1 },
+      { "label": "250 mg / 50 mL (5 mg/mL)", "mgPerMl": 5 }
+    ],
+    "uses": [
+      "Inducción en shock o inestabilidad hemodinámica",
+      "Analgesia multimodal subdisociativa / ahorro de opioides",
+      "Sedación procedural y broncoespasmo refractario"
+    ],
+    "dosing": [
+      { "label": "Inducción IV", "type": "bolus_mg_kg", "min": 1, "max": 2, "formulaText": "1–2 mg/kg IV" },
+      { "label": "Inducción IM", "type": "bolus_mg_kg", "min": 4, "max": 6, "formulaText": "4–6 mg/kg IM (rango amplio según profundidad deseada)" },
+      { "label": "Analgesia subdisociativa IV", "type": "bolus_mg_kg", "min": 0.1, "max": 0.3, "formulaText": "0.1–0.3 mg/kg IV lento (10–15 min) para analgesia multimodal" },
+      { "label": "Infusión analgésica coadyuvante", "type": "inf_mcg_kg_min", "min": 2, "max": 5, "formulaText": "2–5 mcg/kg/min (equiv. 0.12–0.3 mg/kg/h)" }
+    ],
+    "pk": { "onset": "IV 30–60 s · IM 3–5 min", "peak": "IV 1–2 min", "duration": "IV 5–15 min (anestesia)" },
+    "pharmacology": "Bloquea receptores NMDA produciendo anestesia disociativa y potente analgesia. Estimula el sistema simpático (eleva FC, PA y gasto cardíaco) y relaja el músculo liso bronquial. La ketamina racémica difiere en potencia respecto a la S-ketamina (esketamina).",
+    "alerts": [
+      "En pacientes críticos con depleción de catecolaminas puede producir hipotensión paradójica por depresión miocárdica directa.",
+      "Aunque preserva mejor la respiración y reflejos que otros inductores, no garantiza vía aérea protegida ni descarta apnea tras bolos rápidos.",
+      "Reacciones de emergencia/disforia (atenuables con midazolam). Aumenta salivación y consumo miocárdico de O₂.",
+      "No mezclar en la misma jeringa con barbitúricos ni diazepam (precipita)."
+    ]
+  },
+  {
+    "id": "midazolam",
+    "name": "Midazolam",
+    "classShort": "BZD",
+    "classFull": "Benzodiazepina de acción corta",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (CYP3A4 a 1-hidroximidazolam activo); excreción renal",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "5 mg/mL", "mgPerMl": 5 },
+      { "label": "1 mg/mL", "mgPerMl": 1 }
+    ],
+    "infusions": [
+      { "label": "50 mg / 50 mL (1 mg/mL)", "mgPerMl": 1 },
+      { "label": "50 mg / 250 mL (0.2 mg/mL)", "mgPerMl": 0.2 }
+    ],
+    "uses": [
+      "Ansiólisis y premedicación perioperatoria",
+      "Sedación consciente para procedimientos",
+      "Control de convulsiones y sedación continua seleccionada"
+    ],
+    "dosing": [
+      { "label": "Ansiólisis / sedación IV (adulto)", "type": "fixed_mg", "min": 0.5, "max": 2, "formulaText": "0.5–2 mg IV lento, titular c/2–3 min (reducir 50% en ancianos o con opioides)" },
+      { "label": "Premedicación pediátrica PO", "type": "bolus_mg_kg", "min": 0.25, "max": 0.5, "maxDose": 20, "formulaText": "0.25–0.5 mg/kg PO (máx 20 mg)" },
+      { "label": "Premedicación pediátrica IV", "type": "bolus_mg_kg", "min": 0.05, "max": 0.1, "formulaText": "0.05–0.1 mg/kg IV titulado" },
+      { "label": "Infusión sedación continua", "type": "inf_mcg_kg_min", "min": 0.3, "max": 1.7, "formulaText": "0.3–1.7 mcg/kg/min (equiv. 0.02–0.1 mg/kg/h)" }
+    ],
+    "pk": { "onset": "IV 1–2 min · PO 10–20 min", "peak": "IV 3–5 min", "duration": "IV 30–60 min" },
+    "pharmacology": "Modulador alostérico positivo del receptor GABA-A que produce ansiólisis, sedación, amnesia anterógrada y actividad anticonvulsivante. Su anillo imidazólico es hidrosoluble a pH ácido y lipofílico a pH fisiológico.",
+    "alerts": [
+      "Sinergia marcada con opioides y propofol: riesgo alto de hipoventilación, apnea e hipotensión.",
+      "Evitar uso rutinario en adultos mayores por mayor riesgo de delirio perioperatorio.",
+      "El metabolito activo se acumula en insuficiencia renal y en infusiones prolongadas.",
+      "Antídoto: flumazenil."
+    ]
+  },
+  {
+    "id": "dexmedetomidine",
+    "name": "Dexmedetomidina",
+    "brand": "Precedex",
+    "classShort": "Sedante α2",
+    "classFull": "Agonista selectivo de receptores α2-adrenérgicos",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (glucuronidación y CYP2A6); excreción renal",
+    "storage": "15–25 °C (estable diluida en SSF 0.9% o D5W)",
+    "presentations": [
+      { "label": "Vial 100 mcg/mL (200 mcg/2 mL)", "mgPerMl": 0.1 }
+    ],
+    "infusions": [
+      { "label": "200 mcg / 50 mL (4 mcg/mL)", "mgPerMl": 0.004 },
+      { "label": "400 mcg / 100 mL (4 mcg/mL)", "mgPerMl": 0.004 }
+    ],
+    "uses": [
+      "Sedación cooperativa (intubación vigil, procedimientos sin vía aérea invasiva)",
+      "Coadyuvante ahorrador de opioides y anestésicos",
+      "Prevención/manejo de agitación al despertar y sedación en UCI"
+    ],
+    "dosing": [
+      { "label": "Dosis de carga opcional (10 min)", "type": "bolus_mcg_kg", "min": 0.5, "max": 1, "formulaText": "0.5–1 mcg/kg IV en ≥ 10 min (omitir o reducir en ancianos/inestables)" },
+      { "label": "Infusión mantenimiento", "type": "inf_mcg_kg_hr", "min": 0.2, "max": 0.7, "formulaText": "0.2–0.7 mcg/kg/h (en UCI seleccionada hasta 1.4–1.5 mcg/kg/h)" }
+    ],
+    "pk": { "onset": "IV 5–10 min", "peak": "15–30 min", "duration": "Semivida terminal ~2 h" },
+    "pharmacology": "Activa receptores α2 presinápticos en el locus coeruleus reduciendo la liberación de noradrenalina. Induce un sueño fisiológico fácil de despertar, analgesia leve-moderada y mínima depresión respiratoria.",
+    "alerts": [
+      "Bradicardia (incluyendo pausas sinusales o bloqueo AV) e hipotensión dosis-dependientes.",
+      "Los bolos rápidos producen hipertensión transitoria inicial (activación α2B vascular) seguida de bradicardia/hipotensión.",
+      "Reducir dosis en insuficiencia hepática, hipovolemia, ancianos y bloqueo cardíaco preexistente."
+    ]
+  },
+  {
+    "id": "fentanyl",
+    "name": "Fentanilo",
+    "classShort": "Opioide",
+    "classFull": "Agonista opioide µ sintético potente",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (CYP3A4 a norfentanilo inactivo); excreción renal",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "Ampolla 50 mcg/mL", "mgPerMl": 0.05 }
+    ],
+    "infusions": [
+      { "label": "500 mcg / 100 mL (5 mcg/mL)", "mgPerMl": 0.005 },
+      { "label": "Sin diluir (50 mcg/mL)", "mgPerMl": 0.05 }
+    ],
+    "uses": [
+      "Analgesia y atenuación de respuesta simpática en inducción/laringoscopia",
+      "Analgesia perioperatoria y en UCI",
+      "Coadyuvante neuroaxial (intratecal o epidural)"
+    ],
+    "dosing": [
+      { "label": "Inducción / analgesia IV", "type": "bolus_mcg_kg", "min": 1, "max": 2, "formulaText": "1–2 mcg/kg IV (titular; inducción puede usar hasta 3 mcg/kg)" },
+      { "label": "Intratecal (coadyuvante)", "type": "fixed_mcg", "min": 10, "max": 25, "formulaText": "10–25 mcg IT (usar formulación libre de conservantes)" },
+      { "label": "Epidural (bolo)", "type": "fixed_mcg", "min": 50, "max": 100, "formulaText": "50–100 mcg epidural (libre de conservantes)" },
+      { "label": "Infusión IV continua", "type": "inf_mcg_kg_hr", "min": 0.5, "max": 2, "formulaText": "0.5–2 mcg/kg/h IV titulado" }
+    ],
+    "pk": { "onset": "IV 1–2 min", "peak": "IV 3–5 min", "duration": "IV 30–60 min (bolo único)" },
+    "pharmacology": "Opioide altamente lipofílico (~100 veces más potente que morfina). Su efecto tras bolo único termina por redistribución; en infusión prolongada aumenta significativamente su semivida sensible al contexto por acumulación en tejido graso.",
+    "alerts": [
+      "Depresión respiratoria dosis-dependiente, muy potenciada con benzodiazepinas o propofol.",
+      "Rigidez de pared torácica tras bolos rápidos/altos (puede impedir la ventilación; tratar con relajante NM).",
+      "En vía neuroaxial vigilar prurito, náuseas y posible depresión respiratoria tardía.",
+      "Antídoto: naloxona (vigilar renarcotización)."
+    ]
+  },
+  {
+    "id": "remifentanil",
+    "name": "Remifentanilo",
+    "brand": "Ultiva",
+    "classShort": "Opioide",
+    "classFull": "Agonista opioide µ de acción ultracorta",
+    "source": "Ficha FDA / Referencia TIVA vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Esterasas plasmáticas y tisulares inespecíficas (independiente de hígado y riñón)",
+    "storage": "Polvo < 25 °C; una vez reconstituido/diluido usar dentro de 24 h (ver fabricante)",
+    "presentations": [
+      { "label": "Diluido para bolo 10 mcg/mL", "mgPerMl": 0.01 },
+      { "label": "Diluido 20 mcg/mL", "mgPerMl": 0.02 }
+    ],
+    "infusions": [
+      { "label": "1 mg / 50 mL (20 mcg/mL)", "mgPerMl": 0.02 },
+      { "label": "2 mg / 50 mL (40 mcg/mL)", "mgPerMl": 0.04 },
+      { "label": "5 mg / 100 mL (50 mcg/mL)", "mgPerMl": 0.05 }
+    ],
+    "uses": [
+      "Componente analgésico de TIVA / anestesia balanceada rápidamente titulable",
+      "Neurocirugía y procedimientos con despertar rápido predecible"
+    ],
+    "dosing": [
+      { "label": "Inducción / bolo lento (opcional)", "type": "bolus_mcg_kg", "min": 0.5, "max": 1, "formulaText": "0.5–1 mcg/kg IV en ≥ 30–60 s (no administrar en bolo rápido)" },
+      { "label": "Mantenimiento anestesia (infusión)", "type": "inf_mcg_kg_min", "min": 0.05, "max": 0.25, "formulaText": "0.05–0.25 mcg/kg/min (estímulo intenso hasta 0.5–1 mcg/kg/min)" },
+      { "label": "Sedación / ventilación espontánea", "type": "inf_mcg_kg_min", "min": 0.025, "max": 0.1, "formulaText": "0.025–0.1 mcg/kg/min (vigilar FR estrictamente)" }
+    ],
+    "pk": { "onset": "1 min", "peak": "1–3 min", "duration": "3–10 min tras suspender" },
+    "pharmacology": "Opioide con enlace éster degradado por esterasas tisulares y plasmáticas. Mantiene una semivida sensible al contexto constante (~3–4 min) sin importar la duración de la infusión ni la función renal o hepática.",
+    "alerts": [
+      "Calcular dosis por peso corporal ideal en pacientes con obesidad.",
+      "Nunca purgar ni administrar bolos accidentales por la línea de remifentanilo (lavar línea al suspender).",
+      "Planificar analgesia postoperatoria de transición antes de cerrar la infusión (riesgo de dolor agudo e hiperalgesia inducida por opioides).",
+      "Contraindicado para uso neuroaxial (contiene glicina). Bradicardia e hipotensión frecuentes."
+    ]
+  },
+  {
+    "id": "morphine",
+    "name": "Morfina (Sulfato)",
+    "classShort": "Opioide",
+    "classFull": "Agonista opioide µ natural (patrón de referencia)",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (glucuronidación a M3G y M6G activo); excreción renal",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "Diluida 1 mg/mL", "mgPerMl": 1 },
+      { "label": "Diluida 2 mg/mL", "mgPerMl": 2 },
+      { "label": "Ampolla 10 mg/mL", "mgPerMl": 10 }
+    ],
+    "infusions": [
+      { "label": "50 mg / 50 mL (1 mg/mL)", "mgPerMl": 1 }
+    ],
+    "uses": [
+      "Analgesia postoperatoria moderada-severa (incluida PCA IV)",
+      "Analgesia neuroaxial prolongada (p. ej. cesárea o cirugía mayor)"
+    ],
+    "dosing": [
+      { "label": "Analgesia aguda IV (titular)", "type": "bolus_mg_kg", "min": 0.05, "max": 0.1, "formulaText": "0.05–0.1 mg/kg IV (adulto típico: bolos de 2–4 mg c/5–10 min)" },
+      { "label": "Intratecal (libre de conservantes)", "type": "fixed_mcg", "min": 100, "max": 200, "formulaText": "100–200 mcg IT (vigilancia respiratoria 24 h)" },
+      { "label": "Epidural bolo (libre de conservantes)", "type": "fixed_mg", "min": 2, "max": 4, "formulaText": "2–4 mg epidural (vigilancia respiratoria 24 h)" }
+    ],
+    "pk": { "onset": "IV 5–10 min", "peak": "IV 15–30 min", "duration": "IV 3–4 h (IT 18–24 h)" },
+    "pharmacology": "Opioide hidrofílico con inicio y penetración al SNC más lentos que el fentanilo, pero mayor duración analgésica. En espacio intratecal permanece más tiempo en LCR, generando analgesia prolongada y riesgo de migración rostral.",
+    "alerts": [
+      "Evitar o ajustar estrechamente en insuficiencia renal por acumulación de morfina-6-glucurónido (M6G, activo y depresor respiratorio).",
+      "Libera histamina (eritema, prurito, hipotensión leve).",
+      "Para vía espinal/epidural usar exclusivamente ampollas libres de conservantes y cumplir monitorización respiratoria por 24 h.",
+      "Antídoto: naloxona."
+    ]
+  },
+  {
+    "id": "naloxone",
+    "name": "Naloxona",
+    "classShort": "Reversor",
+    "classFull": "Antagonista competitivo de receptores opioides",
+    "source": "Ficha FDA / Guías AHA y anestesia",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática (glucuronidación); excreción renal",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "Diluida 40 mcg/mL (0.4 mg / 10 mL)", "mgPerMl": 0.04 },
+      { "label": "Ampolla 400 mcg/mL (0.4 mg/mL)", "mgPerMl": 0.4 }
+    ],
+    "infusions": [
+      { "label": "2 mg / 500 mL (4 mcg/mL)", "mgPerMl": 0.004 }
+    ],
+    "uses": [
+      "Reversión de depresión respiratoria inducida por opioides",
+      "Sobredosis aguda de opioides"
+    ],
+    "dosing": [
+      { "label": "Reversión titulada postop. (adulto)", "type": "fixed_mcg", "min": 40, "max": 80, "formulaText": "40–80 mcg IV c/2–3 min hasta FR adecuada (en apnea/paro: 0.4–2 mg)" },
+      { "label": "Pediátrico (reversión aguda)", "type": "bolus_mcg_kg", "min": 1, "max": 10, "maxDose": 2000, "formulaText": "1–10 mcg/kg IV (máx 2 mg; en sobredosis grave valorar hasta 100 mcg/kg)" },
+      { "label": "Infusión (opioide de vida media larga)", "type": "inf_mcg_kg_hr", "min": 2, "max": 5, "formulaText": "2–5 mcg/kg/h IV titulado (o ~2/3 de la dosis eficaz/h)" }
+    ],
+    "pk": { "onset": "IV 1–2 min", "peak": "5–10 min", "duration": "30–60 min" },
+    "pharmacology": "Desplaza competitivamente a los opioides (mayor afinidad por receptores µ) sin actividad agonista intrínseca. Su duración suele ser menor que la de morfina, hidromorfona o fentanilo tras infusión.",
+    "alerts": [
+      "Riesgo de renarcotización: vigilar al menos 1–2 h después de la última dosis.",
+      "Titular en dosis pequeñas en postoperatorio para revertir depresión respiratoria sin precipitar dolor súbito, hipertensión, taquicardia ni edema pulmonar agudo.",
+      "En consumidores crónicos puede desencadenar síndrome de abstinencia grave."
+    ]
+  },
+  {
+    "id": "flumazenil",
+    "name": "Flumazenil",
+    "classShort": "Reversor",
+    "classFull": "Antagonista competitivo de benzodiazepinas",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepática; excreción renal",
+    "storage": "15–25 °C",
+    "presentations": [
+      { "label": "Ampolla 0.1 mg/mL (100 mcg/mL)", "mgPerMl": 0.1 }
+    ],
+    "infusions": [],
+    "uses": [
+      "Reversión de sedación consciente o anestesia inducida por benzodiazepinas",
+      "Sobredosis aislada confirmada de benzodiazepinas en casos seleccionados"
+    ],
+    "dosing": [
+      { "label": "Reversión IV adulto (titular)", "type": "fixed_mg", "min": 0.2, "max": 0.5, "formulaText": "0.2 mg IV en 15–30 s; repetir 0.1–0.2 mg c/min (máx habitual 1 mg)" },
+      { "label": "Pediátrico (> 1 año)", "type": "bolus_mcg_kg", "min": 10, "max": 10, "maxDose": 200, "formulaText": "10 mcg/kg IV en 15 s (máx 0.2 mg/dosis; total máx 50 mcg/kg o 1 mg)" }
+    ],
+    "pk": { "onset": "IV 1–2 min", "peak": "6–10 min", "duration": "45–90 min" },
+    "pharmacology": "Bloquea de forma selectiva el sitio de unión de las benzodiazepinas en el complejo receptor GABA-A. No revierte el efecto de opioides ni de propofol.",
+    "alerts": [
+      "Riesgo de convulsiones y arritmias: evitar en intoxicaciones mixtas con antidepresivos tricíclicos u otros proconvulsivantes, uso crónico de BZD o epilepsia controlada con BZD.",
+      "Vigilar resedación durante al menos 1–2 h (su duración puede ser más corta que la de la benzodiazepina administrada)."
+    ]
+  },
+  {
+    "id": "succinylcholine",
+    "name": "Succinilcolina",
+    "classShort": "Relajante NM",
+    "classFull": "Bloqueante neuromuscular despolarizante (suxametonio)",
+    "source": "Ficha FDA / Referencia anestesiológica vigente",
+    "lastReviewed": "2026-12",
+    "elimination": "Hidrólisis rápida por butirilcolinesterasa (pseudocolinesterasa) plasmática",
+    "storage": "Refrigerar 2–8 °C (verificar estabilidad temporal fuera de frío según fabricante)",
+    "presentations": [
+      { "label": "50 mg/mL", "mgPerMl": 50 },
+      { "label": "20 mg/mL", "mgPerMl": 20 },
+      { "label": "Diluida 10 mg/mL", "mgPerMl": 10 }
+    ],
+    "infusions": [],
+    "uses": [
+      "Intubación de secuencia rápida (ISR)",
+      "Tratamiento de emergencia del laringoespasmo"
+    ],
+    "dosing": [
+      { "label": "ISR IV (adulto)", "type": "bolus_mg_kg", "min": 1, "max": 1.5, "formulaText": "1–1.5 mg/kg IV (peso corporal real)" },
+      { "label": "Laringoespasmo IV (rescate)", "type": "bolus_mg_kg", "min": 0.1, "max": 0.5, "formulaText": "0.1–0.5 mg/kg IV" },
+      { "label": "Rescate IM (sin acceso IV)", "type": "bolus_mg_kg", "min": 3, "max": 4, "maxDose": 150, "formulaText": "3–4 mg/kg IM (máx 150 mg)" }
+    ],
+    "pk": { "onset": "IV 30–60 s · IM 2–3 min", "peak": "1 min", "duration": "5–10 min" },
+    "pharmacology": "Mimético de la acetilcolina formado por dos moléculas acopladas: despolariza de forma persistente la placa motora (fasciculaciones) impidiendo la repolarización hasta ser degradado por la butirilcolinesterasa.",
+    "alerts": [
+      "Hiperpotasemia letal: contraindicada en quemaduras > 24–48 h, trauma grave/denervación/inmovilización prolongada, miopatías, distrofias musculares e hiperpotasemia basal.",
+      "Desencadenante conocido de hipertermia maligna.",
+      "Riesgo de bradicardia grave (especialmente en pediatría o con segunda dosis). No usar de rutina en pediatría electiva.",
+      "Puede prolongarse en déficit hereditario o adquirido de butirilcolinesterasa."
+    ]
+  },
+  {
+    "id": "rocuronium",
+    "name": "Rocuronio (Bromuro)",
+    "classShort": "Relajante NM",
+    "classFull": "Bloqueante neuromuscular no despolarizante (aminoesteroide)",
+    "source": "Ficha FDA / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Predominantemente hepatobiliar (sin metabolitos activos relevantes); fracción renal menor",
+    "storage": "Refrigerar 2–8 °C (estable ≤ 25–30 °C hasta 12 semanas según fabricante)",
+    "presentations": [
+      { "label": "Vial 10 mg/mL (50 mg / 5 mL)", "mgPerMl": 10 }
+    ],
+    "infusions": [
+      { "label": "100 mg / 100 mL (1 mg/mL)", "mgPerMl": 1 }
+    ],
+    "uses": [
+      "Intubación estándar y secuencia rápida (alternativa a succinilcolina)",
+      "Relajación neuromuscular quirúrgica y en UCI"
+    ],
+    "dosing": [
+      { "label": "Intubación estándar IV", "type": "bolus_mg_kg", "min": 0.6, "max": 0.6, "formulaText": "0.6 mg/kg IV (peso ideal en obesidad)" },
+      { "label": "Secuencia rápida (ISR) IV", "type": "bolus_mg_kg", "min": 1.2, "max": 1.2, "formulaText": "1.2 mg/kg IV (peso ideal en obesidad)" },
+      { "label": "Mantenimiento IV (bolo)", "type": "bolus_mg_kg", "min": 0.1, "max": 0.2, "formulaText": "0.1–0.2 mg/kg IV guiado por TOF" },
+      { "label": "Infusión continua", "type": "inf_mcg_kg_min", "min": 5, "max": 12, "formulaText": "5–12 mcg/kg/min guiado por monitorización cuantitativa" }
+    ],
+    "pk": { "onset": "0.6 mg/kg: 90–120 s · 1.2 mg/kg: ~60 s", "peak": "2–3 min", "duration": "30–40 min (0.6 mg/kg) · ~60 min (1.2 mg/kg)" },
+    "pharmacology": "Antagonista competitivo de receptores nicotínicos de la placa motora de acción intermedia y rápido inicio. Estabilidad hemodinámica favorable y mínima liberación de histamina.",
+    "alerts": [
+      "Reversible de forma rápida y en cualquier profundidad con sugammadex (bloqueo moderado también con neostigmina).",
+      "Efecto prolongado en insuficiencia hepática, ancianos, hipotermia, sulfato de magnesio y anestésicos volátiles.",
+      "Usar monitorización cuantitativa de TOF y confirmar TOF ≥ 0.9 antes de extubar (ASA 2023)."
+    ]
+  },
+  {
+    "id": "vecuronium",
+    "name": "Vecuronio (Bromuro)",
+    "classShort": "Relajante NM",
+    "classFull": "Bloqueante neuromuscular no despolarizante (aminoesteroide)",
+    "source": "Ficha FDA / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Hepatobiliar (metabolito activo 3-desacetilvecuronio); excreción renal",
+    "storage": "Polvo 15–25 °C; proteger de la luz. Reconstituido: usar en 24 h (ver fabricante)",
+    "presentations": [
+      { "label": "Reconstituido 1 mg/mL", "mgPerMl": 1 },
+      { "label": "Reconstituido 2 mg/mL", "mgPerMl": 2 }
+    ],
+    "infusions": [
+      { "label": "10 mg / 100 mL (0.1 mg/mL)", "mgPerMl": 0.1 }
+    ],
+    "uses": [
+      "Intubación estándar no urgente",
+      "Relajación neuromuscular quirúrgica"
+    ],
+    "dosing": [
+      { "label": "Intubación IV", "type": "bolus_mg_kg", "min": 0.08, "max": 0.1, "formulaText": "0.08–0.1 mg/kg IV" },
+      { "label": "Mantenimiento IV (bolo)", "type": "bolus_mg_kg", "min": 0.01, "max": 0.02, "formulaText": "0.01–0.02 mg/kg IV según TOF" },
+      { "label": "Infusión continua", "type": "inf_mcg_kg_min", "min": 0.8, "max": 1.2, "formulaText": "0.8–1.2 mcg/kg/min guiado por TOF" }
+    ],
+    "pk": { "onset": "2–3 min", "peak": "3–5 min", "duration": "25–40 min" },
+    "pharmacology": "Bloqueante competitivo de duración intermedia con excelente estabilidad cardiovascular (sin liberación relevante de histamina ni efecto vagolítico).",
+    "alerts": [
+      "Su metabolito activo (3-desacetilvecuronio) puede acumularse en insuficiencia renal o infusiones prolongadas.",
+      "Reversible con sugammadex (bloqueo moderado o profundo) o neostigmina (bloqueo moderado).",
+      "Monitorizar con TOF cuantitativo; confirmar TOF ≥ 0.9 previo a extubación."
+    ]
+  },
+  {
+    "id": "cisatracurium",
+    "name": "Cisatracurio (Besilato)",
+    "classShort": "Relajante NM",
+    "classFull": "Bloqueante neuromuscular no despolarizante (bencilisoquinolina)",
+    "source": "Ficha FDA / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Eliminación de Hofmann (pH y temperatura dependiente; independiente de órganos)",
+    "storage": "Refrigerar 2–8 °C; fuera de nevera (≤ 25 °C) usar dentro de 21 días",
+    "presentations": [
+      { "label": "Ampolla 2 mg/mL", "mgPerMl": 2 },
+      { "label": "Vial 5 mg/mL", "mgPerMl": 5 }
+    ],
+    "infusions": [
+      { "label": "40 mg / 100 mL (0.4 mg/mL)", "mgPerMl": 0.4 },
+      { "label": "100 mg / 100 mL (1 mg/mL)", "mgPerMl": 1 }
+    ],
+    "uses": [
+      "Relajación neuromuscular de elección en insuficiencia renal o hepática grave",
+      "Infusión continua en UCI (p. ej. SDRA moderado-grave seleccionado)"
+    ],
+    "dosing": [
+      { "label": "Intubación IV (adulto)", "type": "bolus_mg_kg", "min": 0.15, "max": 0.2, "formulaText": "0.15–0.2 mg/kg IV (pediátrico: 0.1–0.15 mg/kg)" },
+      { "label": "Mantenimiento IV (bolo)", "type": "bolus_mg_kg", "min": 0.03, "max": 0.03, "formulaText": "0.03 mg/kg IV (rango orientativo 0.02–0.05 mg/kg según TOF)" },
+      { "label": "Infusión continua", "type": "inf_mcg_kg_min", "min": 1, "max": 3, "formulaText": "1–3 mcg/kg/min guiado por TOF" }
+    ],
+    "pk": { "onset": "2–3 min", "peak": "3–5 min", "duration": "40–60 min" },
+    "pharmacology": "Estereoisómero del atracurio (~3 veces más potente). No libera histamina clínicamente relevante y genera mucha menos laudanosina, con degradación espontánea independiente del hígado y riñón.",
+    "alerts": [
+      "NO es reversible con sugammadex; requiere neostigmina + anticolinérgico una vez alcanzada recuperación moderada (TOF).",
+      "La hipotermia y acidosis metabólica/respiratoria enlentecen la eliminación de Hofmann.",
+      "Confirmar recuperación cuantitativa TOF ≥ 0.9 antes de extubar."
+    ]
+  },
+  {
+    "id": "atracurium",
+    "name": "Atracurio (Besilato)",
+    "classShort": "Relajante NM",
+    "classFull": "Bloqueante neuromuscular no despolarizante (bencilisoquinolina)",
+    "source": "Referencia anestesiológica vigente / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Eliminación de Hofmann e hidrólisis por esterasas inespecíficas",
+    "storage": "Refrigerar 2–8 °C; fuera de nevera (≤ 25 °C) usar dentro de 14 días",
+    "presentations": [
+      { "label": "Ampolla 10 mg/mL", "mgPerMl": 10 }
+    ],
+    "infusions": [
+      { "label": "50 mg / 100 mL (0.5 mg/mL)", "mgPerMl": 0.5 }
+    ],
+    "uses": [
+      "Relajación neuromuscular quirúrgica (incluyendo disfunción renal o hepática)"
+    ],
+    "dosing": [
+      { "label": "Intubación IV", "type": "bolus_mg_kg", "min": 0.4, "max": 0.5, "formulaText": "0.4–0.5 mg/kg IV lento (en 60 s para atenuar histamina)" },
+      { "label": "Mantenimiento IV (bolo)", "type": "bolus_mg_kg", "min": 0.08, "max": 0.1, "formulaText": "0.08–0.1 mg/kg IV según TOF" },
+      { "label": "Infusión continua", "type": "inf_mcg_kg_min", "min": 5, "max": 10, "formulaText": "5–10 mcg/kg/min guiado por TOF" }
+    ],
+    "pk": { "onset": "2–3 min", "peak": "3–5 min", "duration": "25–35 min" },
+    "pharmacology": "Bloqueante neuromuscular de duración intermedia que no depende de aclaramiento hepático ni renal. Produce laudanosina (metabolito excitatorio del SNC) en mayor proporción que cisatracurio.",
+    "alerts": [
+      "Liberación de histamina con dosis ≥ 0.5 mg/kg o inyección rápida (eritema, hipotensión, posible broncoespasmo).",
+      "NO es reversible con sugammadex; requiere neostigmina + anticolinérgico.",
+      "Potenciado por anestésicos volátiles, magnesio, hipotermia y acidosis. Confirmar TOF ≥ 0.9 previo a extubación."
+    ]
+  },
+  {
+    "id": "neostigmine",
+    "name": "Neostigmina",
+    "classShort": "Reversor",
+    "classFull": "Inhibidor reversible de acetilcolinesterasa",
+    "source": "Ficha FDA / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Excreción renal (~50%) y metabolismo hepático/esterasas",
+    "storage": "15–25 °C; proteger de la luz",
+    "presentations": [
+      { "label": "Ampolla 0.5 mg/mL (2.5 mg / 5 mL)", "mgPerMl": 0.5 },
+      { "label": "Vial 1 mg/mL", "mgPerMl": 1 }
+    ],
+    "infusions": [],
+    "uses": [
+      "Reversión de bloqueo neuromuscular no despolarizante moderado o superficial"
+    ],
+    "dosing": [
+      { "label": "Reversión bloqueo moderado (TOF 2–4)", "type": "bolus_mg_kg", "min": 0.04, "max": 0.05, "maxDose": 5, "formulaText": "0.04–0.05 mg/kg IV (máx 5 mg; con TOF 4 sin fade valorar 0.015–0.03 mg/kg)" },
+      { "label": "Anticolinérgico coadyuvante obligatorio", "type": "note", "formulaText": "Siempre junto a neostigmina", "text": "Glicopirrolato 0.2 mg por cada 1 mg de neostigmina, o atropina 0.01–0.02 mg/kg IV" }
+    ],
+    "pk": { "onset": "IV 2–5 min", "peak": "7–10 min", "duration": "45–90 min" },
+    "pharmacology": "Inhibe la acetilcolinesterasa aumentando la disponibilidad de acetilcolina en la placa motora (y en receptores muscarínicos). Solo es eficaz cuando existe recuperación espontánea parcial.",
+    "alerts": [
+      "Administrar siempre con atropina o glicopirrolato para evitar bradicardia severa, salivación y broncoespasmo.",
+      "No administrar ante bloqueo profundo (TOF 0): ineficaz y alto riesgo de bloqueo residual.",
+      "Un exceso en pacientes ya recuperados puede causar debilidad muscular paradójica. Confirmar TOF ≥ 0.9 antes de extubar."
+    ]
+  },
+  {
+    "id": "sugammadex",
+    "name": "Sugammadex",
+    "brand": "Bridion",
+    "classShort": "Reversor",
+    "classFull": "Ciclodextrina modificada (encapsulador selectivo de BNM aminoesteroide)",
+    "source": "Ficha FDA / Guías ASA BNM 2023",
+    "lastReviewed": "2026-12",
+    "elimination": "Excreción renal sin cambios (precaución / no recomendado con ClCr < 30 mL/min según ficha)",
+    "storage": "< 30 °C; proteger de la luz",
+    "presentations": [
+      { "label": "Vial 100 mg/mL (200 mg / 2 mL)", "mgPerMl": 100 }
+    ],
+    "infusions": [],
+    "uses": [
+      "Reversión rápida de bloqueo moderado, profundo o de rescate por rocuronio/vecuronio"
+    ],
+    "dosing": [
+      { "label": "Bloqueo moderado (≥ 2 respuestas TOF)", "type": "bolus_mg_kg", "min": 2, "max": 2, "formulaText": "2 mg/kg IV (peso corporal real)" },
+      { "label": "Bloqueo profundo (TOF 0, PTC ≥ 1–2)", "type": "bolus_mg_kg", "min": 4, "max": 4, "formulaText": "4 mg/kg IV (peso corporal real)" },
+      { "label": "Rescate inmediato (3 min post-rocuronio 1.2 mg/kg)", "type": "bolus_mg_kg", "min": 16, "max": 16, "formulaText": "16 mg/kg IV (estudiado solo para rocuronio)" }
+    ],
+    "pk": { "onset": "1–3 min", "peak": "2–3 min", "duration": "Encapsulación estable" },
+    "pharmacology": "Forma complejos de inclusión 1:1 en el plasma con rocuronio y vecuronio, reduciendo rápidamente su concentración libre y revirtiendo incluso el bloqueo profundo sin efectos anticolinérgicos.",
+    "alerts": [
+      "Solo actúa sobre rocuronio y vecuronio; INEFECTIVO frente a cisatracurio, atracurio o succinilcolina.",
+      "Anticoncepción hormonal: equivale a omitir una dosis (indicar método de barrera/no hormonal por 7 días).",
+      "Riesgo poco frecuente pero serio de bradicardia marcada y anafilaxia.",
+      "Si requiere re-bloqueo neuromuscular inmediato tras sugammadex, preferir una bencilisoquinolina (cisatracurio/atracurio). Confirmar TOF ≥ 0.9."
+    ]
+  }
+]
