@@ -1,1 +1,19 @@
-
+{
+  "name": "Anestesia Dosis & Fármacos",
+  "short_name": "Anestesia",
+  "description": "Guía farmacológica y calculadora de dosis e infusiones offline para quirófano.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1426",
+  "theme_color": "#0b1426",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
