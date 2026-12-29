@@ -1,1 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1426" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Anestesia" />
+  <title>Anestesia Dosis & Fármacos</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Anestesia Dosis</h1>
+      <p class="subtitle">Guía farmacológica offline · Uso educativo</p>
+    </div>
+    <span id="offlineBadge" class="badge">Offline listo</span>
+  </header>
 
+  <main class="container">
+    <section class="controls">
+      <div class="weight-box">
+        <label for="weightInput">Peso paciente (kg)</label>
+        <div class="weight-row">
+          <input id="weightInput" type="number" inputmode="decimal" min="0.5" max="250" step="0.5" value="70" />
+          <div class="quick-weights">
+            <button type="button" data-w="10">10</button>
+            <button type="button" data-w="25">25</button>
+            <button type="button" data-w="70">70</button>
+            <button type="button" data-w="90">90</button>
+          </div>
+        </div>
+      </div>
+
+      <input id="searchInput" type="search" placeholder="Buscar fármaco, clase o uso (ej. rocuronio, TIVA, ISR)..." autocomplete="off" />
+
+      <div id="classFilters" class="chips"></div>
+    </section>
+
+    <div class="disclaimer">
+      Referencia educativa basada en guías y fichas farmacológicas vigentes. Confirma siempre dosis, diluciones, peso ideal/real y estado clínico antes de administrar.
+    </div>
+
+    <p id="resultCount" class="count-label"></p>
+    <section id="drugList" class="drug-list"></section>
+  </main>
+
+  <dialog id="drugModal" class="modal">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalClass" class="muted"></p>
+        </div>
+        <button id="closeModal" class="icon-btn" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
